@@ -10,7 +10,7 @@ ros: none (optional ROS 1 Kinetic hooks for the real Denso, not used)
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/run_demo.sh, docker/pick_demo_headless.py, docker/prepare_ikfast.py
 base_image: ros:kinetic-ros-base-xenial
-gpu_required: no
+gpu_required: "no"
 data: bundled (OpenRAVE models, object/contact YAML profiles, data/contact_data/analytical_rigid1234.npz, scenarios/exp2)
 demo: pytest (informational) + scripts/generate_contact_constraint.py (suction-cup contact wrench set via cdd + ContactSimplifier) + headless pick-demo of the paper's exp2 scenario (4 objects, BiRRT + TOPP-RA with the contact-stability constraint) in OpenRAVE, with kinematic-only retiming for comparison
 run_command: docker build --progress=plain -t osrr/hungpham2511__rapid-transport:demo . && docker run --rm --name osrr_rapidtransport osrr/hungpham2511__rapid-transport:demo
@@ -20,7 +20,7 @@ fixes: OpenRAVE 0.9 + FCL 0.5.0 from source (layers shared with the robotsp repl
 image_size: 2.06 GB
 build_minutes: 5 (OpenRAVE/FCL layers cached; about 20 more from scratch)
 work_minutes: 30
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
