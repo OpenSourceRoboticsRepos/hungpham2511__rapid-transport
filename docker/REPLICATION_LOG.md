@@ -89,7 +89,8 @@ Pytest result: 27 failed, 16 passed, 2 skipped, 5 errors. All failures and error
 
 ## How to reproduce
 ```
-cd /data/ecervera/OSRR/ICRA/2019/repos/hungpham2511__rapid-transport
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/hungpham2511__rapid-transport.git
+cd hungpham2511__rapid-transport
 docker build --progress=plain -t osrr/hungpham2511__rapid-transport:demo .
 docker run --rm --name osrr_rapidtransport osrr/hungpham2511__rapid-transport:demo
 # options: -e DEMO_SKIP_TESTS=1, -e DEMO_SCENE=scenarios/<scene>.yaml
